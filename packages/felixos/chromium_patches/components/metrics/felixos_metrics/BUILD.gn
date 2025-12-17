@@ -1,0 +1,46 @@
+diff --git a/components/metrics/felixos_metrics/BUILD.gn b/components/metrics/felixos_metrics/BUILD.gn
+new file mode 100644
+index 0000000000000..c57c43bb575ea
+--- /dev/null
++++ b/components/metrics/felixos_metrics/BUILD.gn
+@@ -0,0 +1,39 @@
++# Copyright 2025 The Chromium Authors
++# Use of this source code is governed by a BSD-style license that can be
++# found in the LICENSE file.
++
++import("//build/config/features.gni")
++
++static_library("felixos_metrics") {
++  sources = [
++    "felixos_metrics.cc",
++    "felixos_metrics.h",
++    "felixos_metrics_prefs.cc",
++    "felixos_metrics_prefs.h",
++    "felixos_metrics_service.cc",
++    "felixos_metrics_service.h",
++    "felixos_metrics_service_factory.cc",
++    "felixos_metrics_service_factory.h",
++  ]
++
++  deps = [
++    "//base",
++    "//chrome/browser/profiles:profile",
++    "//chrome/common:constants",
++    "//components/keyed_service/content",
++    "//components/keyed_service/core",
++    "//components/pref_registry",
++    "//components/prefs",
++    "//components/version_info",
++    "//content/public/browser",
++    "//net",
++    "//services/network/public/cpp",
++    "//services/network/public/mojom",
++    "//url",
++  ]
++
++  public_deps = [
++    "//base",
++    "//components/keyed_service/core",
++  ]
++}
+\ No newline at end of file

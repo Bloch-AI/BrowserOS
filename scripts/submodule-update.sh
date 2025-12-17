@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-DIR="packages/browseros-agent"
+DIR="packages/felixos-agent"
 BRANCH="${1:-main}"
 
 git -C "$DIR" fetch origin "$BRANCH" --tags

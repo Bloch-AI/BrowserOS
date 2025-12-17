@@ -1,6 +1,6 @@
 ---
 title: "Setting up Ollama"
-description: "Configure Ollama to work with BrowserOS for local AI capabilities"
+description: "Configure Ollama to work with FelixOS for local AI capabilities"
 icon: "robot"
 ---
 
@@ -8,7 +8,7 @@ icon: "robot"
 
 <Steps>
   <Step title="Navigate to AI Settings">
-    Navigate to `chrome://settings/browseros-ai` to add Ollama as a provider.
+    Navigate to `chrome://settings/felixos-ai` to add Ollama as a provider.
   </Step>
   <Step title="Get Model ID">
     Get the model ID of your Ollama model (e.g., `gpt-oss:20b`)
@@ -32,7 +32,7 @@ If you don't want to run from CLI with CORS settings, we recommend using LM Stud
 
 ### Step 1: Navigate to Settings Page
 
-Navigate to the BrowserOS AI settings page at `chrome://settings/browseros-ai`
+Navigate to the FelixOS AI settings page at `chrome://settings/felixos-ai`
 
 <Frame>
   <img src="/images/setting-up-ollama/ollama-step1.png" alt="Navigate to settings page" />
@@ -48,7 +48,7 @@ Identify and copy your Ollama model ID for configuration.
 
 ### Step 3: Start Ollama from CLI
 
-Run Ollama with the required CORS settings to allow BrowserOS to connect:
+Run Ollama with the required CORS settings to allow FelixOS to connect:
 
 ```bash
 OLLAMA_ORIGINS="*" ollama serve
